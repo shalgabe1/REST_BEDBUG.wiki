@@ -1,1 +1,1 @@
-Welcome to the BIPTech [REST](https://github.com/shalgabe1/REST_BEDBUG/wiki/REST) BEDBUG wiki! This wiki is devoted to the REST BEDBUG sensor suite. This system uses a Raspberry BI B+ as a controller.
+Welcome to the BIPTech [REST](https://github.com/shalgabe1/REST_BEDBUG/wiki/REST) BEDBUG wiki! This wiki is devoted to the REST BEDBUG sensor suite. This system uses a [Raspberry-Pi](https://github.com/shalgabe1/REST_BEDBUG/wiki/Raspberry-Pi) as a controller.
